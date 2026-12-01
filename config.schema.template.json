@@ -118,6 +118,9 @@
           "getTopic": {
             "type": "string"
           },
+          "format": {
+            "type": "string"
+          },
           "units": {
             "type": "string"
           }

@@ -44,7 +44,7 @@ export class CustomCharacteristic {
       const customCharacteristic = class CustomCharacteristic extends Characteristic {
         constructor() {
           super(config.name, config.uuid, {
-            format: Formats.UINT32,
+            format: config.format ?? Formats.UINT32,
             perms: [ Perms.PAIRED_READ, Perms.NOTIFY ],
             unit: config.units,
           });

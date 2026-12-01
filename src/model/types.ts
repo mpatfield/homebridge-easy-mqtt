@@ -101,6 +101,7 @@ export type CustomCharacteristicConfig = Assertable & {
   uuid: string,
   name: string,
   getTopic: string,
+  format?: string,
   units?: string,
 }
 
