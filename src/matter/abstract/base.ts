@@ -253,7 +253,7 @@ export abstract class BaseMatterAccessory<C extends BaseAccessoryConfig = BaseAc
 
       if (bool && autoResetHandlerKey !== undefined) {
         this.startAutoResetTimeout(() => {
-          this.getHandler(path.clusterKey, autoResetHandlerKey)?.(false);
+          this.getHandler(path.clusterKey, autoResetHandlerKey)?.(false, { uuid: this.UUID });
         });
       }
 
