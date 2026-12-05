@@ -2,10 +2,13 @@
 
 All notable changes to homebridge-easy-mqtt will be documented in this file.
 
-## 2.3.1-beta.0
+## 2.3.1-beta.1
 
 ### Added
 - `format` option in [Custom Characteristics](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Custom-Characteristics) config
+
+### Changed
+- Updated dependencies
 
 ### Notes
 - Please consider giving this plugin a ⭐️ on [GitHub](https://github.com/mpatfield/homebridge-easy-mqtt) if you're finding it useful!
