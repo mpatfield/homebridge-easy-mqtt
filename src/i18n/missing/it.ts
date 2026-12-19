@@ -211,7 +211,7 @@ const it = {
   },
 
   valve: {
-    durationTopicsIgnored: '%s is using a built-in timer, so duration topics %s will be ignored', // accessory name, list of topics
+    durationTopicsIgnored: '%s has Simulate Duration enabled so topics %s will be ignored', // accessory name, list of topics
   },
 };
 

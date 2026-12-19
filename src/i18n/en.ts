@@ -677,7 +677,7 @@ const en = {
     configured: '%s is configured', // accessory name
     configuredFuture: 'Setting %s is to configured…', // accessory name
     durationRemaining: '%s has %d seconds remaining', // accessory name
-    durationTopicsIgnored: '%s is using a built-in timer, so duration topics %s will be ignored', // accessory name, list of topics
+    durationTopicsIgnored: '%s has Simulate Duration enabled so topics %s will be ignored', // accessory name, list of topics
     inactive: '%s is inactive', // accessory name
     inactiveSet: 'Setting %s to inactive…', // accessory name
     inUse: '%s is in use', // accessory name

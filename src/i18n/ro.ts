@@ -655,7 +655,6 @@ const ro = {
     configured: '%s este configurat',
     configuredFuture: 'Se setează %s ca configurat…',
     durationRemaining: '%s mai are %d secunde rămase',
-    durationTopicsIgnored: '%s folosește un cronometru integrat, așa că topicurile de durată %s vor fi ignorate',
     inUse: '%s este în uz',
     inactive: '%s este inactiv',
     inactiveSet: 'Se setează %s ca inactiv…',

@@ -32,6 +32,9 @@ const vi = {
     transformedTopic: 'Transforming topic from %s to %s', // topic, topic
   },
 
+  valve: {
+    durationTopicsIgnored: '%s has Simulate Duration enabled so topics %s will be ignored', // accessory name, list of topics
+  },
 };
 
 export default vi;

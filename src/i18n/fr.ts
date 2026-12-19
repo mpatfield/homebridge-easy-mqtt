@@ -655,7 +655,6 @@ const fr = {
     configured: '%s est configuré',
     configuredFuture: 'Réglage de %s sur configuré…',
     durationRemaining: '%s a %d secondes restantes',
-    durationTopicsIgnored: '%s utilise une minuterie intégrée, donc les sujets de durée %s seront ignorés',
     inUse: '%s est en usage',
     inactive: '%s est inactif',
     inactiveSet: 'Réglage de %s sur inactif…',

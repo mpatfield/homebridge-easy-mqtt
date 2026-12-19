@@ -655,7 +655,6 @@ const da = {
     configured: '%s er konfigureret',
     configuredFuture: 'Sætter %s til konfigureret…',
     durationRemaining: '%s har %d sekunder tilbage',
-    durationTopicsIgnored: '%s bruger en indbygget timer, så varigheds-emner (duration topics) %s vil blive ignoreret',
     inUse: '%s er i brug',
     inactive: '%s er inaktiv',
     inactiveSet: 'Sætter %s til inaktiv…',

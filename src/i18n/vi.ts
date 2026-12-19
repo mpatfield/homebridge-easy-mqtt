@@ -655,7 +655,6 @@ const vi = {
     configured: '%s đã được cấu hình',
     configuredFuture: 'Đang đặt %s thành cấu hình…',
     durationRemaining: '%s còn %d giây',
-    durationTopicsIgnored: '%s đang sử dụng bộ hẹn giờ tích hợp, vì vậy các topic thời lượng %s sẽ bị bỏ qua',
     inUse: '%s đang được sử dụng',
     inactive: '%s không hoạt động',
     inactiveSet: 'Đang đặt %s thành không hoạt động…',
