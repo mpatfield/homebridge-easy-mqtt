@@ -2,7 +2,7 @@
 
 All notable changes to homebridge-easy-mqtt will be documented in this file.
 
-## 2.3.2-beta.0 ()
+## 2.3.2 (2026-12-28)
 
 ### Changed
 - Updated dependencies
