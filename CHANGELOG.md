@@ -2,13 +2,18 @@
 
 All notable changes to homebridge-easy-mqtt will be documented in this file.
 
-## 2.3.2 (2026-12-28)
+## 2.3.3 (2026-12-31)
 
 ### Changed
 - Updated dependencies
 
 ### Notes
 - Please consider giving this plugin a ⭐️ on [GitHub](https://github.com/mpatfield/homebridge-easy-mqtt) if you're finding it useful!
+
+## 2.3.2 (2026-12-28)
+
+### Changed
+- Updated dependencies
 
 ## 2.3.1 (2026-12-08)
 
